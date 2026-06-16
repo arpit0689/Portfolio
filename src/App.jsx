@@ -112,6 +112,13 @@ const projects = [
     stack: ["React", "Vite", "Tailwind", "Framer Motion"],
     github: "https://github.com/arpit0689/TextAlchemy.",
   },
+  {
+    title: "Bill Splitting & Expense Sharing Calculator",
+    subtitle: "Responsive bill-sharing utility",
+    text: "A responsive utility that helps users split bills accurately by calculating taxes, tips, and individual contributions using equal or custom expense sharing.",
+    stack: ["React", "Vite", "JavaScript", "CSS", "Local Storage"],
+    github: "https://github.com/arpit0689/Smart-Split-Bill-Calculator",
+  },
 ];
 
 const education = [
